@@ -1,13 +1,11 @@
-<h1 align="center">Shaik Abdul Ahmed</h1>
+<h1 align="center">
+  <img src="assets/banner.svg" alt="Shaik Abdul Ahmed: MCA graduate, Python and data science, Windows and Android apps" width="900">
+</h1>
 
 <p align="center">
-  MCA graduate &nbsp;·&nbsp; Python &amp; data science &nbsp;·&nbsp; Windows and Android apps
-</p>
-
-<p align="center">
-  <a href="mailto:skabdulahmed1438@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/abdul-ahmed-shaik-61447a257/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://skabdulahmed8.github.io/aask-portfolio/"><img src="https://img.shields.io/badge/Portfolio-View_Site-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:skabdulahmed1438@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-4F46E5?style=for-the-badge&labelColor=0B1020&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/abdul-ahmed-shaik-61447a257/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&labelColor=0B1020&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://skabdulahmed8.github.io/aask-portfolio/"><img src="https://img.shields.io/badge/Portfolio-View_Site-4F46E5?style=for-the-badge&labelColor=0B1020&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 ## About

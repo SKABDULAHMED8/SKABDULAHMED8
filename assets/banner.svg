@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="t d">
+  <title id="t">Shaik Abdul Ahmed</title>
+  <desc id="d">MCA graduate. Python and data science. Windows and Android apps.</desc>
+  <style>
+    :root { --bg:#F6F7FB; --ink:#0B1020; --mute:#4B5368; --accent:#4F46E5; --line:#D9DCE8; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0B1020; --ink:#F6F7FB; --mute:#A3AABF; --accent:#8B85FF; --line:#232A45; } }
+    .bg { fill: var(--bg); }
+    .name { fill: var(--ink); font: 700 58px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; letter-spacing: -1.5px; }
+    .role { fill: var(--mute); font: 400 21px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .rule { stroke: var(--accent); stroke-width: 4; }
+    .grid { stroke: var(--line); stroke-width: 1; }
+    .mark { fill: var(--accent); }
+  </style>
+  <rect class="bg" width="900" height="220" rx="14"/>
+  <g class="grid"><line x1="60" y1="0" x2="60" y2="220"/><line x1="840" y1="0" x2="840" y2="220"/><line x1="0" y1="168" x2="900" y2="168"/></g>
+  <line class="rule" x1="60" y1="64" x2="132" y2="64"/>
+  <text class="name" x="60" y="128">Shaik Abdul Ahmed</text>
+  <text class="role" x="60" y="199">MCA graduate  /  Python &amp; data science  /  Windows and Android apps</text>
+  <circle class="mark" cx="840" cy="168" r="6"/>
+</svg>
