@@ -10,7 +10,7 @@
 
 ## About
 
-I build small, fast, privacy-friendly tools: Windows utilities, an Android TV launcher, browser tools and a machine-learning web app. Most of them work offline and solve one problem well.
+I build small, fast tools that do one job well: Windows utilities, an Android TV launcher, browser tools and a machine-learning web app. They work offline where they can, need no admin rights where possible, and show no ads.
 
 **Open to:** Data Analyst · Python Developer · Entry-Level Data Scientist roles.
 
