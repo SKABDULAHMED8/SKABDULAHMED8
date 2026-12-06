@@ -14,20 +14,34 @@ I build small, fast tools that do one job well: Windows utilities, an Android TV
 
 **Open to:** Data Analyst · Python Developer · Entry-Level Data Scientist roles.
 
-## Featured projects
+## Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Aura Launcher**](https://github.com/SKABDULAHMED8/AuraTVLauncher) | Lightweight Android TV launcher with app shortcuts, favorites and customizable themes. No ads. | Kotlin |
-| [**Clipit**](https://github.com/SKABDULAHMED8/ClipitFunction) | Runs a command in CMD, PowerShell 5.1 or 7 and copies the complete output to the clipboard. Saves large outputs to a log file. One-command installer. | PowerShell |
-| [**Watch Task Monitor**](https://github.com/SKABDULAHMED8/Watch-Task-Monitor-PS-CMD) | Shows elapsed time, status and exit code of any CMD or PowerShell command and logs every run. [Write-up](https://amas-tech-blog.hashnode.dev/how-to-monitor-cmd-and-powershell-commands-on-windows-execution-time-logs-exit-codes) | PowerShell |
-| [**Loupe**](https://github.com/SKABDULAHMED8/Loupe-8) · [Live](https://skabdulahmed8.github.io/Loupe-8/) | Image resizer that runs in the browser. | HTML · JavaScript |
-| [**Auto Cursor Robo**](https://github.com/SKABDULAHMED8/AutoCursorRobo) | Tray app that keeps a Windows PC awake with natural cursor movement and stops when you return. | C# |
-| [**Bengaluru House Price Prediction**](https://github.com/SKABDULAHMED8/HOME_PRICE_PREDICTION_PROJECT) | Machine-learning web app that predicts house prices from location, BHK, area and bathrooms. | Python · scikit-learn · Flask |
+Every complete public repository appears here as a card, oldest first. New repositories are added automatically.
 
-### More
+<p align="center">
+  <a href="https://github.com/SKABDULAHMED8/SKABDULAHMED8/actions/workflows/refresh-repos.yml"><img src="https://img.shields.io/badge/Refresh-repo_list-4F46E5?style=for-the-badge&labelColor=0B1020&logo=githubactions&logoColor=white" alt="Refresh repo list"/></a>
+</p>
 
-[Icon Converter](https://github.com/SKABDULAHMED8/icon-converter) (images to Windows `.ico`, offline) · [Battery Rescue Alert](https://github.com/SKABDULAHMED8/BatteryRescueAlert) (battery threshold warnings) · [Light PC Cleaner](https://github.com/SKABDULAHMED8/LightPCCleaner) (offline temp and cache cleaner) · [Chrome Cache Cleaner](https://github.com/SKABDULAHMED8/ChromeCleanerBuild) (offline Chrome cache cleaner) · [Global Markets in IST](https://github.com/SKABDULAHMED8/global-markets-ist) (exchange open/close status in IST) · [Portfolio site](https://github.com/SKABDULAHMED8/aask-portfolio)
+<p align="center"><sub>The list updates itself every Monday. To update it now, open the button above and choose Run workflow.</sub></p>
+
+<!-- PROJECTS:START -->
+<p align="center">
+<a href="https://github.com/SKABDULAHMED8/HOME_PRICE_PREDICTION_PROJECT"><img src="assets/cards/HOME_PRICE_PREDICTION_PROJECT.svg" alt="HOME_PRICE_PREDICTION_PROJECT: Machine-learning web app that predicts Bengaluru house prices from location, BHK, area and bathrooms." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/global-markets-ist"><img src="assets/cards/global-markets-ist.svg" alt="global-markets-ist: Open and close status of major stock exchanges in Indian Standard Time, with daylight saving handled." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/aask-portfolio"><img src="assets/cards/aask-portfolio.svg" alt="aask-portfolio: Personal portfolio website." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/Loupe-8"><img src="assets/cards/Loupe-8.svg" alt="Loupe-8: Image resizer that runs in the browser." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/ChromeCleanerBuild"><img src="assets/cards/ChromeCleanerBuild.svg" alt="ChromeCleanerBuild: Offline Windows tool that clears the Chrome cache and local storage." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/LightPCCleaner"><img src="assets/cards/LightPCCleaner.svg" alt="LightPCCleaner: Offline cleaner for browser caches, temp files and thumbnails. A scan never deletes anything." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/icon-converter"><img src="assets/cards/icon-converter.svg" alt="icon-converter: Converts PNG, JPG, WEBP, HEIC and SVG images to Windows .ico files. Runs offline." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/BatteryRescueAlert"><img src="assets/cards/BatteryRescueAlert.svg" alt="BatteryRescueAlert: Lightweight Windows notifier that warns at the battery levels you choose. It only warns and never changes system settings." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/AutoCursorRobo"><img src="assets/cards/AutoCursorRobo.svg" alt="AutoCursorRobo: Windows tray app that keeps your PC awake with natural cursor movement and stops when you return." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/AuraTVLauncher"><img src="assets/cards/AuraTVLauncher.svg" alt="AuraTVLauncher: Lightweight Android TV launcher with app shortcuts, favorites and customizable themes. No ads." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/ClipitFunction"><img src="assets/cards/ClipitFunction.svg" alt="ClipitFunction: Runs a command in CMD or PowerShell and copies the complete output to the clipboard. Large outputs are saved to a log file." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/Watch-Task-Monitor-PS-CMD"><img src="assets/cards/Watch-Task-Monitor-PS-CMD.svg" alt="Watch-Task-Monitor-PS-CMD: Shows elapsed time, status and exit code of any CMD or PowerShell command and logs every run." width="49%"></a>
+</p>
+
+<p align="center">Live: <a href="https://skabdulahmed8.github.io/aask-portfolio/">Portfolio</a> &nbsp;|&nbsp; <a href="https://skabdulahmed8.github.io/Loupe-8/">Loupe</a> &nbsp;|&nbsp; <a href="https://amas-tech-blog.hashnode.dev/how-to-monitor-cmd-and-powershell-commands-on-windows-execution-time-logs-exit-codes">Watch Task Monitor article</a></p>
+<!-- PROJECTS:END -->
 
 ## Tech
 

@@ -1,0 +1,97 @@
+{
+  "AuraTVLauncher": {
+    "summary": "Lightweight Android TV launcher with app shortcuts, favorites and customizable themes. No ads.",
+    "tags": [
+      "Kotlin",
+      "Android TV"
+    ]
+  },
+  "AutoCursorRobo": {
+    "summary": "Windows tray app that keeps your PC awake with natural cursor movement and stops when you return.",
+    "tags": [
+      "C#",
+      "Windows"
+    ],
+    "logo": "assets/robo.png"
+  },
+  "icon-converter": {
+    "summary": "Converts PNG, JPG, WEBP, HEIC and SVG images to Windows .ico files. Runs offline.",
+    "tags": [
+      "JavaScript",
+      "Offline"
+    ]
+  },
+  "Loupe-8": {
+    "summary": "Image resizer that runs in the browser.",
+    "tags": [
+      "HTML",
+      "JavaScript"
+    ],
+    "live": "https://skabdulahmed8.github.io/Loupe-8/",
+    "live_label": "Loupe"
+  },
+  "ChromeCleanerBuild": {
+    "summary": "Offline Windows tool that clears the Chrome cache and local storage.",
+    "tags": [
+      "C#",
+      "Windows",
+      "Offline"
+    ]
+  },
+  "global-markets-ist": {
+    "summary": "Open and close status of major stock exchanges in Indian Standard Time, with daylight saving handled.",
+    "tags": [
+      "HTML",
+      "JavaScript"
+    ]
+  },
+  "aask-portfolio": {
+    "summary": "Personal portfolio website.",
+    "tags": [
+      "HTML",
+      "CSS"
+    ],
+    "live": "https://skabdulahmed8.github.io/aask-portfolio/",
+    "live_label": "Portfolio"
+  },
+  "Watch-Task-Monitor-PS-CMD": {
+    "summary": "Shows elapsed time, status and exit code of any CMD or PowerShell command and logs every run.",
+    "tags": [
+      "PowerShell",
+      "Windows"
+    ],
+    "live": "https://amas-tech-blog.hashnode.dev/how-to-monitor-cmd-and-powershell-commands-on-windows-execution-time-logs-exit-codes",
+    "live_label": "Watch Task Monitor article"
+  },
+  "LightPCCleaner": {
+    "summary": "Offline cleaner for browser caches, temp files and thumbnails. A scan never deletes anything.",
+    "tags": [
+      "C#",
+      "WPF",
+      "Offline"
+    ]
+  },
+  "HOME_PRICE_PREDICTION_PROJECT": {
+    "summary": "Machine-learning web app that predicts Bengaluru house prices from location, BHK, area and bathrooms.",
+    "tags": [
+      "Python",
+      "scikit-learn",
+      "Flask"
+    ]
+  },
+  "ClipitFunction": {
+    "summary": "Runs a command in CMD or PowerShell and copies the complete output to the clipboard. Large outputs are saved to a log file.",
+    "tags": [
+      "PowerShell",
+      "Windows"
+    ],
+    "logo": "assets/clipit.png"
+  },
+  "BatteryRescueAlert": {
+    "summary": "Lightweight Windows notifier that warns at the battery levels you choose. It only warns and never changes system settings.",
+    "tags": [
+      "C#",
+      "Windows"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+name: Refresh repo list
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Pillow (shrinks logos)
+        run: pip install pillow
+      - name: Rebuild project cards and README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/build_profile.py
+      - name: Commit changes
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git -c user.name="SHAIK ABDUL AHMED" -c user.email="138009836+SKABDULAHMED8@users.noreply.github.com" commit -m "Refresh project cards"
+          git push
