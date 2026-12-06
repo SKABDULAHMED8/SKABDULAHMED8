@@ -12,9 +12,9 @@
     .mark { fill: var(--accent); }
   </style>
   <rect class="bg" width="900" height="220" rx="14"/>
-  <g class="grid"><line x1="60" y1="0" x2="60" y2="220"/><line x1="840" y1="0" x2="840" y2="220"/><line x1="0" y1="168" x2="900" y2="168"/></g>
-  <line class="rule" x1="60" y1="64" x2="132" y2="64"/>
-  <text class="name" x="60" y="128">Shaik Abdul Ahmed</text>
-  <text class="role" x="60" y="199">MCA graduate  /  Python &amp; data science  /  Windows and Android apps</text>
-  <circle class="mark" cx="840" cy="168" r="6"/>
+  <g class="grid"><line x1="450" y1="0" x2="450" y2="34"/><line x1="450" y1="186" x2="450" y2="220"/><line x1="60" y1="110" x2="150" y2="110"/><line x1="750" y1="110" x2="840" y2="110"/></g>
+  <line class="rule" x1="414" y1="58" x2="486" y2="58"/>
+  <text class="name" x="450" y="124" text-anchor="middle">Shaik Abdul Ahmed</text>
+  <text class="role" x="450" y="164" text-anchor="middle">MCA graduate  /  Python &amp; data science  /  Windows and Android apps</text>
+  <circle class="mark" cx="450" cy="190" r="5"/>
 </svg>

@@ -2,6 +2,8 @@ name: Refresh repo list
 
 on:
   workflow_dispatch:
+  push:
+    paths: ["data/**", "scripts/**"]
   schedule:
     - cron: "17 3 * * 1"
 

@@ -9,6 +9,12 @@ OWNER = os.environ.get("OWNER", "SKABDULAHMED8")
 OLDEST_FIRST = True  # shortcut: chronological by creation date; set False for newest first
 LOGO_MAX_BYTES = 2_000_000  # source file limit; bitmaps are shrunk to 96 px (needs Pillow, else only files under 60 KB are used)
 W, H = 440, 168
+CONTACTS = [  # label, link, neon colour
+    ("Email", "mailto:skabdulahmed1438@gmail.com", "#22D3EE"),
+    ("LinkedIn", "https://www.linkedin.com/in/abdul-ahmed-shaik-61447a257/", "#818CF8"),
+    ("Portfolio", "https://skabdulahmed8.github.io/aask-portfolio/", "#E879F9"),
+]
+LIVE_COLORS = ["#4ADE80", "#22D3EE", "#FACC15", "#FB923C"]
 MIME = {"png": "image/png", "svg": "image/svg+xml", "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp"}
 CURATED = json.load(open("data/repos.json")) if os.path.exists("data/repos.json") else {}
 
@@ -105,6 +111,30 @@ def find_logo(repo, hint=None):
     return logo_data_uri(repo, best[1], best[2].lower()) if best else None
 
 
+def neon_button(label, color, width=None):
+    """Glowing neon pill as an SVG image. The pulse stops when the viewer prefers reduced motion."""
+    w = width or max(150, 44 + int(len(label) * 8.6))
+    h, m = 44, 10
+    tw, th = w + 2 * m, h + 2 * m
+    e = html.escape(label)
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{tw}" height="{th}" viewBox="0 0 {tw} {th}" role="img" aria-label="{e}">'
+        f'<title>{e}</title><defs><filter id="g" x="-30%" y="-90%" width="160%" height="280%"><feGaussianBlur stdDeviation="3.4" result="b"/>'
+        '<feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+        '<filter id="gt" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="1.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
+        '<style>.glow{animation:pulse 2.8s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.72}50%{opacity:1}}'
+        '@media (prefers-reduced-motion:reduce){.glow{animation:none}}'
+        f'.t{{fill:{color};font:600 15px \'Segoe UI\',Inter,Helvetica,Arial,sans-serif;letter-spacing:.4px}}</style>'
+        f'<rect x="{m}" y="{m}" width="{w}" height="{h}" rx="{h // 2}" fill="#0B1020"/>'
+        f'<g class="glow" filter="url(#g)"><rect x="{m}" y="{m}" width="{w}" height="{h}" rx="{h // 2}" fill="none" stroke="{color}" stroke-width="2"/></g>'
+        f'<g class="glow" filter="url(#gt)"><text class="t" x="{tw / 2}" y="{m + h / 2 + 5}" text-anchor="middle">{e}</text></g></svg>'
+    )
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
 def wrap(text, width=56, lines=3):
     out = textwrap.wrap(text, width=width)
     if len(out) > lines:
@@ -150,7 +180,7 @@ def main():
     repos = [r for r in list_repos() if is_complete(r)]
     repos.sort(key=lambda r: r["created_at"], reverse=not OLDEST_FIRST)
     os.makedirs("assets/cards", exist_ok=True)
-    keep, cards, live = set(), [], []
+    keep, cards, live, keep_btn = set(), [], [], set()
     for r in repos:
         name, meta = r["name"], CURATED.get(r["name"], {})
         summary = meta.get("summary") or (r.get("description") or "").strip() or readme_summary(name)
@@ -164,14 +194,29 @@ def main():
         alt = html.escape(f"{name}: {summary}", quote=True)
         cards.append(f'<a href="https://github.com/{OWNER}/{name}"><img src="assets/cards/{name}.svg" alt="{alt}" width="49%"></a>')
         if meta.get("live"):
-            live.append(f'<a href="{meta["live"]}">{html.escape(meta.get("live_label", name))}</a>')
+            label = meta.get("live_label", name)
+            fn = f"live-{slug(label)}.svg"
+            open(f"assets/buttons/{fn}", "w", encoding="utf-8").write(neon_button(label, LIVE_COLORS[len(live) % len(LIVE_COLORS)]))
+            live.append(f'<a href="{meta["live"]}"><img src="assets/buttons/{fn}" alt="Open {html.escape(label, quote=True)}" height="64"></a>')
+            keep_btn.add(fn)
     for f in os.listdir("assets/cards"):  # drop cards of repos that are gone or no longer complete
         if f.endswith(".svg") and f not in keep:
             os.remove(os.path.join("assets/cards", f))
     block = '<p align="center">\n' + "\n".join(cards) + "\n</p>"
     if live:
-        block += '\n\n<p align="center">Live: ' + " &nbsp;|&nbsp; ".join(live) + "</p>"
+        block += '\n\n<h3 align="center">Live</h3>\n\n<p align="center">\n' + "\n".join(live) + "\n</p>"
+    os.makedirs("assets/buttons", exist_ok=True)
+    contact = []
+    for label, link, color in CONTACTS:
+        fn = f"contact-{slug(label)}.svg"
+        open(f"assets/buttons/{fn}", "w", encoding="utf-8").write(neon_button(label, color, width=170))
+        contact.append(f'<a href="{link}"><img src="assets/buttons/{fn}" alt="{label}" height="64"></a>')
+        keep_btn.add(fn)
+    for f in os.listdir("assets/buttons"):  # live buttons of repos that no longer have a live link
+        if f.startswith("live-") and f not in keep_btn:
+            os.remove(os.path.join("assets/buttons", f))
     s = open("README.md", encoding="utf-8").read()
+    s = re.sub(r"(<!-- CONTACT:START -->).*?(<!-- CONTACT:END -->)", lambda m: m.group(1) + '\n<p align="center">\n' + "\n".join(contact) + "\n</p>\n" + m.group(2), s, flags=re.S)
     s = re.sub(r"(<!-- PROJECTS:START -->).*?(<!-- PROJECTS:END -->)", lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), s, flags=re.S)
     open("README.md", "w", encoding="utf-8").write(s)
     print(f"{len(repos)} cards: " + ", ".join(r["name"] for r in repos))

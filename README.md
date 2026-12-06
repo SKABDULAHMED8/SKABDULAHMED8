@@ -2,11 +2,13 @@
   <img src="assets/banner.svg" alt="Shaik Abdul Ahmed: MCA graduate, Python and data science, Windows and Android apps" width="900">
 </h1>
 
+<!-- CONTACT:START -->
 <p align="center">
-  <a href="mailto:skabdulahmed1438@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-4F46E5?style=for-the-badge&labelColor=0B1020&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/abdul-ahmed-shaik-61447a257/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&labelColor=0B1020&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://skabdulahmed8.github.io/aask-portfolio/"><img src="https://img.shields.io/badge/Portfolio-View_Site-4F46E5?style=for-the-badge&labelColor=0B1020&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:skabdulahmed1438@gmail.com"><img src="assets/buttons/contact-email.svg" alt="Email" height="64"></a>
+<a href="https://www.linkedin.com/in/abdul-ahmed-shaik-61447a257/"><img src="assets/buttons/contact-linkedin.svg" alt="LinkedIn" height="64"></a>
+<a href="https://skabdulahmed8.github.io/aask-portfolio/"><img src="assets/buttons/contact-portfolio.svg" alt="Portfolio" height="64"></a>
 </p>
+<!-- CONTACT:END -->
 
 ## About
 
@@ -16,13 +18,7 @@ I build small, fast tools that do one job well: Windows utilities, an Android TV
 
 ## Projects
 
-Every complete public repository appears here as a card, oldest first. New repositories are added automatically.
-
-<p align="center">
-  <a href="https://github.com/SKABDULAHMED8/SKABDULAHMED8/actions/workflows/refresh-repos.yml"><img src="https://img.shields.io/badge/Refresh-repo_list-4F46E5?style=for-the-badge&labelColor=0B1020&logo=githubactions&logoColor=white" alt="Refresh repo list"/></a>
-</p>
-
-<p align="center"><sub>The list updates itself every Monday. To update it now, open the button above and choose Run workflow.</sub></p>
+Every complete public repository appears here as a card, oldest first. The list updates itself every Monday.
 
 <!-- PROJECTS:START -->
 <p align="center">
@@ -40,7 +36,13 @@ Every complete public repository appears here as a card, oldest first. New repos
 <a href="https://github.com/SKABDULAHMED8/Watch-Task-Monitor-PS-CMD"><img src="assets/cards/Watch-Task-Monitor-PS-CMD.svg" alt="Watch-Task-Monitor-PS-CMD: Shows elapsed time, status and exit code of any CMD or PowerShell command and logs every run." width="49%"></a>
 </p>
 
-<p align="center">Live: <a href="https://skabdulahmed8.github.io/aask-portfolio/">Portfolio</a> &nbsp;|&nbsp; <a href="https://skabdulahmed8.github.io/Loupe-8/">Loupe</a> &nbsp;|&nbsp; <a href="https://amas-tech-blog.hashnode.dev/how-to-monitor-cmd-and-powershell-commands-on-windows-execution-time-logs-exit-codes">Watch Task Monitor article</a></p>
+<h3 align="center">Live</h3>
+
+<p align="center">
+<a href="https://skabdulahmed8.github.io/aask-portfolio/"><img src="assets/buttons/live-portfolio.svg" alt="Open Portfolio" height="64"></a>
+<a href="https://skabdulahmed8.github.io/Loupe-8/"><img src="assets/buttons/live-loupe.svg" alt="Open Loupe" height="64"></a>
+<a href="https://amas-tech-blog.hashnode.dev/how-to-monitor-cmd-and-powershell-commands-on-windows-execution-time-logs-exit-codes"><img src="assets/buttons/live-watch-task-monitor-article.svg" alt="Open Watch Task Monitor article" height="64"></a>
+</p>
 <!-- PROJECTS:END -->
 
 ## Tech
