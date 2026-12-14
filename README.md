@@ -34,6 +34,7 @@ Every complete public repository appears here as a card, oldest first. The list 
 <a href="https://github.com/SKABDULAHMED8/AuraTVLauncher"><img src="assets/cards/AuraTVLauncher.svg" alt="AuraTVLauncher: Lightweight Android TV launcher with app shortcuts, favorites and customizable themes. No ads." width="49%"></a>
 <a href="https://github.com/SKABDULAHMED8/ClipitFunction"><img src="assets/cards/ClipitFunction.svg" alt="ClipitFunction: Runs a command in CMD or PowerShell and copies the complete output to the clipboard. Large outputs are saved to a log file." width="49%"></a>
 <a href="https://github.com/SKABDULAHMED8/Watch-Task-Monitor-PS-CMD"><img src="assets/cards/Watch-Task-Monitor-PS-CMD.svg" alt="Watch-Task-Monitor-PS-CMD: Shows elapsed time, status and exit code of any CMD or PowerShell command and logs every run." width="49%"></a>
+<a href="https://github.com/SKABDULAHMED8/SignStudio"><img src="assets/cards/SignStudio.svg" alt="SignStudio: Browser-based signature preparation, image cleanup, and PDF editing. Processes files locally in the browser." width="49%"></a>
 </p>
 
 <h3 align="center">Live</h3>
@@ -42,6 +43,7 @@ Every complete public repository appears here as a card, oldest first. The list 
 <a href="https://skabdulahmed8.github.io/aask-portfolio/"><img src="assets/buttons/live-portfolio.svg" alt="Open Portfolio" height="64"></a>
 <a href="https://skabdulahmed8.github.io/Loupe-8/"><img src="assets/buttons/live-loupe.svg" alt="Open Loupe" height="64"></a>
 <a href="https://amas-tech-blog.hashnode.dev/how-to-monitor-cmd-and-powershell-commands-on-windows-execution-time-logs-exit-codes"><img src="assets/buttons/live-watch-task-monitor-article.svg" alt="Open Watch Task Monitor article" height="64"></a>
+<a href="https://skabdulahmed8.github.io/SignStudio/"><img src="assets/buttons/live-signstudio.svg" alt="Open SignStudio" height="64"></a>
 </p>
 <!-- PROJECTS:END -->
 
