@@ -30,6 +30,16 @@
     "live": "https://skabdulahmed8.github.io/Loupe-8/",
     "live_label": "Loupe"
   },
+  "SignStudio": {
+    "summary": "Browser-based signature preparation, image cleanup, and PDF editing. Processes files locally in the browser.",
+    "tags": [
+      "JavaScript",
+      "PDF",
+      "Privacy"
+    ],
+    "live": "https://skabdulahmed8.github.io/SignStudio/",
+    "live_label": "SignStudio"
+  },
   "ChromeCleanerBuild": {
     "summary": "Offline Windows tool that clears the Chrome cache and local storage.",
     "tags": [
